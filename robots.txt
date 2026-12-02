@@ -2,5 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /admin.html
 
-Sitemap: https://pakistan-scholars-trinova11.vercel.app/sitemap.xml
-Sitemap: https://pakistan-scholars-trinova11.vercel.app/sitemap1.xml
+Sitemap: https://pakistan-scholars-fresh-786.vercel.app/sitemap.xml

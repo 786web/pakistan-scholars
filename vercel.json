@@ -25,5 +25,19 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "key": "host",
+          "value": "pakistan-scholars-fresh-786.vercel.app"
+        }
+      ],
+      "destination": "https://pakistans-scholar.devs.surf/:path*",
+      "permanent": true
+    }
   ]
 }

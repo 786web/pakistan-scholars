@@ -32,7 +32,6 @@
       "has": [
         {
           "type": "host",
-          "key": "host",
           "value": "pakistan-scholars-fresh-786.vercel.app"
         }
       ],
